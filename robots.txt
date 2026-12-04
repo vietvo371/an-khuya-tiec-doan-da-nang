@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://an-khuya-tiec-doan-da-nang.pages.dev/sitemap.xml
+Sitemap: https://vietvo371.github.io/an-khuya-tiec-doan-da-nang/sitemap.xml
